@@ -1,0 +1,113 @@
+/* Fonts: the Latin subsets embedded in the design, served from /public/fonts.
+   Each @font-face keeps the weight declared by the design. */
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Libre Caslon Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/libre-caslon-display-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/libre-caslon-text-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/libre-caslon-text-latin-700.woff2") format("woff2");
+}
+
+body {
+  margin: 0;
+  background: #e4e2dd;
+}
+a {
+  color: #222220;
+  text-decoration: none;
+}
+a:hover {
+  color: #5c5c56;
+}
+
+/* One route, two designs: the desktop board below 900px is replaced by the phone board. */
+.show-phone {
+  display: none;
+}
+@media (max-width: 899px) {
+  .show-desk {
+    display: none;
+  }
+  .show-phone {
+    display: block;
+  }
+}
+
+/* Narrow screens for the desktop designs. Each rule uses !important, so the designed
+   inline values stay exactly as drawn at 900px and wider. */
+@media (max-width: 899px) {
+  .rs-grid {
+    display: block !important;
+  }
+  .rs-grid > * + * {
+    margin-top: 32px;
+  }
+  .rs-flex {
+    flex-wrap: wrap !important;
+  }
+  .rs-nowrap {
+    white-space: normal !important;
+  }
+  .rs-fs {
+    font-size: max(24px, calc(var(--fs) * 0.42)) !important;
+    overflow-wrap: anywhere;
+  }
+  .rs-mt {
+    margin-top: max(48px, calc(var(--mt) * 0.5)) !important;
+  }
+  .rs-page {
+    padding: 28px 20px 56px !important;
+  }
+  .rs-img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+  .rs-box {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100%;
+  }
+}
+

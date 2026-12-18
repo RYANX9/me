@@ -1,0 +1,473 @@
+/* Generated from the design: each screen's own rules, scoped to that screen. */
+/* 01_home_desktop */
+.scope-desk .lab {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-desk .meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  font:
+    400 15px/1.45 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-desk .meta span {
+  display: block;
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin-bottom: 6px;
+}
+.scope-desk .meta b {
+  font-weight: 600;
+}
+.scope-desk .serif {
+  font-family: "Libre Caslon Display", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  margin: 0;
+  color: #222220;
+}
+.scope-desk .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-desk .tile {
+  position: relative;
+  background: #c8c7c1;
+  box-sizing: border-box;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.scope-desk .stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Libre Caslon Text", serif;
+  font-size: 30px;
+  line-height: 1.25;
+}
+.scope-desk .stages li {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+}
+.scope-desk .stages .lab {
+  font-size: 12px;
+  min-width: 26px;
+  color: #222220;
+}
+.scope-desk .title {
+  font:
+    600 26px/1.15 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: -0.01em;
+  margin: 22px 0 0;
+}
+.scope-desk .status {
+  font:
+    400 14px/1.5 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin: 8px 0 0;
+}
+.scope-desk .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1.5px solid #222220;
+  color: #222220;
+  font:
+    600 15px/1 "Hanken Grotesk",
+    sans-serif;
+  background: transparent;
+  cursor: pointer;
+}
+.scope-desk .btn:hover {
+  background: #222220;
+  color: #e4e2dd;
+}
+.scope-desk .btn:active {
+  transform: scale(0.97);
+}
+/* 02_home_phone */
+.scope-phone .lab {
+  font:
+    500 12px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-phone .serif {
+  font-family: "Libre Caslon Display", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  margin: 0;
+  color: #222220;
+}
+.scope-phone .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-phone .tile {
+  position: relative;
+  background: #c8c7c1;
+  box-sizing: border-box;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.scope-phone .stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Libre Caslon Text", serif;
+  font-size: 22px;
+  line-height: 1.25;
+}
+.scope-phone .stages li {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+.scope-phone .stages .lab {
+  font-size: 11px;
+  min-width: 22px;
+  color: #222220;
+}
+.scope-phone .title {
+  font:
+    600 22px/1.15 "Hanken Grotesk",
+    sans-serif;
+  margin: 16px 0 0;
+}
+.scope-phone .status {
+  font:
+    400 13px/1.5 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin: 6px 0 0;
+}
+.scope-phone .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1.5px solid #222220;
+  color: #222220;
+  font:
+    600 15px/1 "Hanken Grotesk",
+    sans-serif;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+}
+.scope-phone .btn:hover {
+  background: #222220;
+  color: #e4e2dd;
+}
+.scope-phone .btn:active {
+  transform: scale(0.97);
+}
+/* 03_projects */
+.scope-projects .lab {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-projects .meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  font:
+    400 15px/1.45 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-projects .meta span {
+  display: block;
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin-bottom: 6px;
+}
+.scope-projects .meta b {
+  font-weight: 600;
+}
+.scope-projects .serif {
+  font-family: "Libre Caslon Display", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  margin: 0;
+  color: #222220;
+}
+.scope-projects .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-projects .tile {
+  position: relative;
+  background: #c8c7c1;
+  box-sizing: border-box;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.scope-projects .stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Libre Caslon Text", serif;
+  font-size: 24px;
+  line-height: 1.22;
+}
+.scope-projects .stages li {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+}
+.scope-projects .stages .lab {
+  font-size: 11px;
+  min-width: 22px;
+  color: #222220;
+}
+.scope-projects .title {
+  font:
+    600 24px/1.15 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: -0.01em;
+  margin: 20px 0 0;
+}
+.scope-projects .status {
+  font:
+    400 14px/1.5 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin: 8px 0 0;
+}
+/* 04_case_study */
+.scope-case .lab {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-case .meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  font:
+    400 15px/1.45 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-case .meta span {
+  display: block;
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin-bottom: 6px;
+}
+.scope-case .meta b {
+  font-weight: 600;
+}
+.scope-case .serif {
+  font-family: "Libre Caslon Display", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  margin: 0;
+  color: #222220;
+}
+.scope-case .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-case .tile {
+  position: relative;
+  background: #c8c7c1;
+  box-sizing: border-box;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.scope-case .stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Libre Caslon Text", serif;
+  font-size: 26px;
+  line-height: 1.25;
+}
+.scope-case .stages li {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+}
+.scope-case .stages .lab {
+  font-size: 11px;
+  min-width: 22px;
+  color: #222220;
+}
+.scope-case .facts dt {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-case .facts dd {
+  margin: 6px 0 0;
+  font:
+    400 16px/1.5 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-case .facts div + div {
+  margin-top: 28px;
+}
+.scope-case .body p {
+  font-family: "Libre Caslon Text", serif;
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 0;
+}
+.scope-case .body p + p {
+  margin-top: 1.1em;
+}
+/* About section at the foot of the homepage. */
+.scope-home-about .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-home-about .facts dt {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-home-about .facts dd {
+  margin: 6px 0 0;
+  font:
+    400 15px/1.5 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-home-about .facts div + div {
+  margin-top: 24px;
+}
+/* 06_publications */
+.scope-pub .lab {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-pub .meta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  font:
+    400 15px/1.45 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-pub .meta span {
+  display: block;
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  color: #5c5c56;
+  margin-bottom: 6px;
+}
+.scope-pub .meta b {
+  font-weight: 600;
+}
+.scope-pub .serif {
+  font-family: "Libre Caslon Display", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  margin: 0;
+  color: #222220;
+}
+.scope-pub .txt {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  color: #222220;
+}
+.scope-pub .facts dt {
+  font:
+    500 13px/1.3 "Hanken Grotesk",
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5c5c56;
+  margin: 0;
+}
+.scope-pub .facts dd {
+  margin: 6px 0 0;
+  font:
+    400 16px/1.5 "Hanken Grotesk",
+    sans-serif;
+}
+.scope-pub .facts div + div {
+  margin-top: 22px;
+}
+.scope-pub .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1.5px solid #222220;
+  color: #222220;
+  font:
+    600 15px/1 "Hanken Grotesk",
+    sans-serif;
+  background: transparent;
+  cursor: pointer;
+}
+.scope-pub .btn:hover {
+  background: #222220;
+  color: #e4e2dd;
+}
+.scope-pub .btn:active {
+  transform: scale(0.97);
+}
